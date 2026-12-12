@@ -15,8 +15,8 @@ let currentDay = 0;
 
 if (today.getFullYear() === 2026) {
     if (today.getMonth() === 11) {
-        // currentDay = today.getDate();
-        currentDay = 25
+        currentDay = today.getDate();
+        // currentDay = 25
     } else if (today > new Date(2026, 11, 25)) {
         currentDay = 25;
     }
