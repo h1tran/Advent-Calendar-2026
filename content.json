@@ -204,5 +204,14 @@
                 "src": "./assets/Benta.png"
             }
         ]
+    },
+    "16": {
+	"username": "Geruna",
+	"media": [
+	    {
+		"type": "image",
+		"src": "./assets/Geruna.webp"
+	    }
+	]
     }
 }
