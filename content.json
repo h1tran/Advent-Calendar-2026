@@ -174,7 +174,7 @@
             }
         ]
     },
-        "13": {
+    "13": {
         "username": "Shadowking",
         "media": [
             {
@@ -184,6 +184,42 @@
             {
                 "type": "text",
                 "src": "./assets/Shadowking.txt"
+            }
+        ]
+    },
+    "14": {
+        "username": "Lovecraft",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Lovecraft.png"
+            }
+        ]
+    },
+    "15": {
+        "username": "Benta",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Benta.png"
+            }
+        ]
+    },
+    "16": {
+        "username": "Geruna",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Geruna.webp"
+            }
+        ]
+    },
+    "17": {
+        "username": "Yesuo / Orlando",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Yesuo.mp4"
             }
         ]
     }
