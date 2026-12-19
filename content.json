@@ -231,5 +231,23 @@
                 "src": "./assets/Xav.png"
             }
         ]
+    },
+    "19": {
+        "username": "FAAC",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/FAAC.png"
+            }
+        ]
+    },
+    "20": {
+        "username": "Seed / Henry",
+        "media": [
+            {
+                "type": "audio",
+                "src": "./assets/Senry.wav"
+            }
+        ]
     }
 }
