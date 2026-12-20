@@ -249,5 +249,14 @@
                 "src": "./assets/Senry.wav"
             }
         ]
+    },
+    "21": {
+        "username": "Gumshoe",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Gumshoe.png"
+            }
+        ]
     }
 }
