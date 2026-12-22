@@ -258,5 +258,22 @@
                 "src": "./assets/Gumshoe.png"
             }
         ]
+    },
+    "22": {
+        "username": "Seed / Bacon",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Bacon.png"
+            },
+            {
+                "type": "audio",
+                "src": "./assets/Thousand_Years.wav"
+            },
+            {
+                "type": "text",
+                "src": "./assets/Bacon.txt"
+            }
+        ]
     }
 }
