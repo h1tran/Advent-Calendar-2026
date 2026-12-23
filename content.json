@@ -284,5 +284,18 @@
                 "src": "./assets/Von.png"
             }
         ]
+    },
+    "24": {
+        "username": "Spica",
+        "media": [
+            {
+                "type": "image",
+                "src": "./assets/Spica_1.png"
+            },
+            {
+                "type": "image",
+                "src": "./assets/Spica_2.png"
+            }
+        ]
     }
 }
