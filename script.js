@@ -20,7 +20,7 @@ if (today.getFullYear() === 2026) {
         if (today.getHours() < 8) {
             currentDay--;
         }
-        // currentDay = 25;
+        currentDay = 25;
     } else if (today > new Date(2026, 11, 25, 8, 0, 0)) {
         currentDay = 25;
     }
