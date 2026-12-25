@@ -390,6 +390,16 @@ async function createModal(day) {
             placeholder.appendChild(playBtn);
             media = placeholder;
         }
+
+        if (item.type === 'iframe-video') {
+            const iframe = document.createElement('iframe');
+            iframe.width = 560;
+            iframe.height = 315;
+            iframe.src = `https://www.youtube.com/embed/${item.src}`;
+            iframe.frameBorder = 0;
+            media = iframe;
+        }
+
         if (item.type === 'fugi') {
             const fugiWrapper = document.createElement('div');
             fugiWrapper.className = 'modal-image-wrapper';
